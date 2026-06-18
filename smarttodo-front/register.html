@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>注册 - SmartTodo</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <header class="topbar glass">
+      <a class="brand" href="./index.html">SmartTodo</a>
+      <nav class="nav">
+        <a href="./login.html">登录</a>
+      </nav>
+    </header>
+
+    <main class="auth-shell">
+      <section class="auth-panel">
+        <p class="eyebrow">Create account</p>
+        <h1>注册</h1>
+        <form class="form" id="registerForm">
+          <label
+            >用户名<input
+              name="username"
+              type="text"
+              placeholder="alice"
+              required
+          /></label>
+          <label
+            >昵称<input name="nickname" type="text" placeholder="Alice"
+          /></label>
+          <label
+            >密码<input
+              name="password"
+              type="password"
+              placeholder="至少 6 位"
+              required
+          /></label>
+          <button class="button primary full" type="submit">创建账号</button>
+        </form>
+        <p class="muted">已有账号？<a href="./login.html">去登录</a></p>
+      </section>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

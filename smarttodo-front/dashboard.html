@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>工作台 - SmartTodo</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html">SmartTodo</a>
+      <nav class="nav user-nav" aria-label="当前用户">
+        <span class="user-avatar" id="userAvatar">U</span>
+        <span class="user-name" id="userName">用户</span>
+      </nav>
+    </header>
+
+    <main class="dashboard">
+      <section class="dashboard-head">
+        <div>
+          <p class="eyebrow">Dashboard</p>
+          <h1>今天要完成什么？</h1>
+        </div>
+        <div class="filters" aria-label="筛选排序">
+          <button class="active" data-filter="all">全部</button>
+          <button data-filter="active">待办</button>
+          <button data-filter="completed">完成</button>
+        </div>
+      </section>
+
+      <section class="composer">
+        <input id="todoInput" type="text" placeholder="输入一个新任务" />
+        <select id="priorityInput" aria-label="优先级">
+          <option value="1">高优先级</option>
+          <option value="2" selected>中优先级</option>
+          <option value="3">低优先级</option>
+        </select>
+        <button class="button primary" id="addTodo" type="button">添加</button>
+      </section>
+
+      <section class="todo-layout">
+        <div class="todo-list" id="todoList"></div>
+        <aside class="summary-panel">
+          <p class="eyebrow">Summary</p>
+          <h2 id="summaryText">0 项待办</h2>
+          <p>
+            当前任务数据来自 SmartTodo 后端 API，刷新页面后仍会保留。
+          </p>
+        </aside>
+      </section>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
+
+
+
+

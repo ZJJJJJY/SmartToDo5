@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartTodo</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./index.html">SmartTodo</a>
+    <nav class="nav">
+      <a href="./login.html">登录</a>
+      <a href="./register.html" class="nav-pill">注册</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal Task Studio</p>
+        <h1>把今天的任务，整理得更轻盈。</h1>
+        <p class="hero-text">一个简洁的待办工作台原型。当前页面只做前端展示和本地交互，后续你可以自己接入 SmartTodo 后端 API。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="./dashboard.html">打开工作台</a>
+          <a class="button secondary" href="./login.html">登录账号</a>
+        </div>
+      </div>
+      <div class="device-preview" aria-label="SmartTodo preview">
+        <div class="preview-header">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="preview-body">
+          <div class="preview-title-row">
+            <strong>Today</strong>
+            <span>4 tasks</span>
+          </div>
+          <div class="preview-item high"><span></span>完成 Node.js 实验</div>
+          <div class="preview-item"><span></span>整理接口映射表</div>
+          <div class="preview-item done"><span></span>复习 Sequelize 模型</div>
+          <div class="preview-card">
+            <b>Focus</b>
+            <p>优先完成高价值事项，剩下的慢慢来。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <article>
+        <h2>清晰</h2>
+        <p>按待办、已完成、优先级和截止日期组织任务。</p>
+      </article>
+      <article>
+        <h2>克制</h2>
+        <p>界面只保留必要操作，让任务本身成为主角。</p>
+      </article>
+      <article>
+        <h2>可联调</h2>
+        <p>结构已预留登录、注册、任务工作台页面，方便后续接 API。</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

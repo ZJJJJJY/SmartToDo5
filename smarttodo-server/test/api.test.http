@@ -1,0 +1,80 @@
+@baseUrl = http://localhost:3000
+@token =
+@todoId =
+
+### Health check
+GET {{baseUrl}}/
+
+### Register user A
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "alice",
+  "password": "123456",
+  "nickname": "Alice"
+}
+
+### Login user A
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "alice",
+  "password": "123456"
+}
+
+### Get profile
+GET {{baseUrl}}/api/auth/profile
+Authorization: Bearer {{token}}
+
+### Update profile
+PUT {{baseUrl}}/api/auth/profile
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "nickname": "Alice 同学",
+  "avatar": "alice.png"
+}
+
+### Create todo
+POST {{baseUrl}}/api/todos
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "完成 Node.js 实验",
+  "priority": 1,
+  "deadline": "2026-06-20T18:00:00.000Z"
+}
+
+### List todos
+GET {{baseUrl}}/api/todos?status=all&sort=createdAt
+Authorization: Bearer {{token}}
+
+### List active todos by priority
+GET {{baseUrl}}/api/todos?status=active&sort=priority
+Authorization: Bearer {{token}}
+
+### Update todo
+PUT {{baseUrl}}/api/todos/{{todoId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "完成 SmartTodo 后端实验",
+  "priority": 2,
+  "deadline": "2026-06-22T18:00:00.000Z"
+}
+
+### Toggle todo
+PATCH {{baseUrl}}/api/todos/{{todoId}}/toggle
+Authorization: Bearer {{token}}
+
+### Delete todo
+DELETE {{baseUrl}}/api/todos/{{todoId}}
+Authorization: Bearer {{token}}
+
+### Missing token test
+GET {{baseUrl}}/api/todos
